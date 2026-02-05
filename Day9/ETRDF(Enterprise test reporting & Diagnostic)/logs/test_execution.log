@@ -1,0 +1,26 @@
+2026-02-05 14:07:57,145 - INFO - STARTING TEST: test_insufficient_funds
+2026-02-05 14:07:57,161 - INFO - validating payment failure due to insufficient funds
+2026-02-05 14:07:57,163 - INFO - FINISHED TEST: test_insufficient_funds
+2026-02-05 14:07:57,170 - INFO - STARTING TEST: test_invalid_payment_amount
+2026-02-05 14:07:57,172 - INFO - validating payment failure due to invalid amount
+2026-02-05 14:07:57,177 - INFO - FINISHED TEST: test_invalid_payment_amount
+2026-02-05 14:07:57,185 - INFO - validating successful payment processing
+2026-02-05 14:07:57,200 - INFO - STARTING TEST: test_refund_success
+2026-02-05 14:07:57,203 - INFO - validating successful refund processing
+2026-02-05 14:07:57,207 - INFO - FINISHED TEST: test_refund_success
+2026-02-05 14:07:57,211 - INFO - STARTING TEST: test_refund_failure
+2026-02-05 14:07:57,215 - INFO - validating refund failure due to unsuccessful transaction
+2026-02-05 14:07:57,218 - INFO - FINISHED TEST: test_refund_failure
+2026-02-05 14:10:33,203 - INFO - STARTING TEST: test_insufficient_funds
+2026-02-05 14:10:33,203 - INFO - validating payment failure due to insufficient funds
+2026-02-05 14:10:33,206 - INFO - FINISHED TEST: test_insufficient_funds
+2026-02-05 14:10:33,209 - INFO - STARTING TEST: test_invalid_payment_amount
+2026-02-05 14:10:33,209 - INFO - validating payment failure due to invalid amount
+2026-02-05 14:10:33,212 - INFO - FINISHED TEST: test_invalid_payment_amount
+2026-02-05 14:10:33,212 - INFO - validating successful payment processing
+2026-02-05 14:10:33,221 - INFO - STARTING TEST: test_refund_success
+2026-02-05 14:10:33,228 - INFO - validating successful refund processing
+2026-02-05 14:10:33,232 - INFO - FINISHED TEST: test_refund_success
+2026-02-05 14:10:33,233 - INFO - STARTING TEST: test_refund_failure
+2026-02-05 14:10:33,233 - INFO - validating refund failure due to unsuccessful transaction
+2026-02-05 14:10:33,233 - INFO - FINISHED TEST: test_refund_failure
