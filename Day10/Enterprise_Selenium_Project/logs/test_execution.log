@@ -1,0 +1,134 @@
+2026-02-06 15:54:27,246 - INFO - ====== WebDriver manager ======
+2026-02-06 15:54:31,492 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 15:54:33,144 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 15:54:52,991 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 15:58:56,167 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPConnectionPool(host='localhost', port=59792): Read timed out. (read timeout=120)")': /session/aff2f097863f305fd4124f9171e89191
+2026-02-06 15:59:57,738 - INFO - ====== WebDriver manager ======
+2026-02-06 16:00:01,324 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:00:03,585 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:00:04,370 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:00:23,967 - INFO - ====== WebDriver manager ======
+2026-02-06 16:00:27,384 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:00:27,625 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:00:27,936 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:00:53,976 - INFO - ====== WebDriver manager ======
+2026-02-06 16:00:57,640 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:00:57,939 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:01:13,295 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:01:22,205 - INFO - ====== WebDriver manager ======
+2026-02-06 16:01:26,649 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:01:26,861 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:01:27,325 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:01:29,784 - INFO - Login page loading
+2026-02-06 16:03:05,367 - INFO - ====== WebDriver manager ======
+2026-02-06 16:03:07,930 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:03:08,149 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:03:08,336 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:03:10,118 - INFO - Login page loading
+2026-02-06 16:03:18,557 - INFO - Closing browser
+2026-02-06 16:03:22,673 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=63702): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/56efa0d7f73ea513d3a4b13c45215642
+2026-02-06 16:03:26,764 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=63702): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/56efa0d7f73ea513d3a4b13c45215642
+2026-02-06 16:03:30,859 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=63702): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/56efa0d7f73ea513d3a4b13c45215642
+2026-02-06 16:04:34,988 - INFO - ====== WebDriver manager ======
+2026-02-06 16:04:37,293 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:04:37,591 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:04:37,903 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:04:52,087 - INFO - Closing browser
+2026-02-06 16:04:56,166 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=56521): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/b764d0b71ac26c77c8cba0bac89bfa21
+2026-02-06 16:05:00,268 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=56521): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/b764d0b71ac26c77c8cba0bac89bfa21
+2026-02-06 16:05:04,363 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=56521): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/b764d0b71ac26c77c8cba0bac89bfa21
+2026-02-06 16:05:08,471 - INFO - ====== WebDriver manager ======
+2026-02-06 16:05:11,206 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:05:11,409 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:05:11,602 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:05:24,352 - INFO - Closing browser
+2026-02-06 16:05:28,465 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=56400): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/307ae70777b24dd9d232655a7968bd83
+2026-02-06 16:05:32,553 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=56400): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/307ae70777b24dd9d232655a7968bd83
+2026-02-06 16:05:36,645 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=56400): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/307ae70777b24dd9d232655a7968bd83
+2026-02-06 16:05:40,725 - INFO - ====== WebDriver manager ======
+2026-02-06 16:05:43,641 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:05:43,849 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:05:44,075 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:06:04,354 - INFO - Closing browser
+2026-02-06 16:06:08,440 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=50463): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/5455e773ee692b5abfbe09f87dca73a5
+2026-02-06 16:06:12,503 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=50463): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/5455e773ee692b5abfbe09f87dca73a5
+2026-02-06 16:06:16,572 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=50463): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/5455e773ee692b5abfbe09f87dca73a5
+2026-02-06 16:06:20,636 - INFO - ====== WebDriver manager ======
+2026-02-06 16:06:23,547 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:06:23,778 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:06:24,003 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:06:35,291 - INFO - Closing browser
+2026-02-06 16:06:39,377 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62882): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/3104e3531e7de7193ef2011fa133c4ff
+2026-02-06 16:06:43,479 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62882): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/3104e3531e7de7193ef2011fa133c4ff
+2026-02-06 16:06:47,583 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62882): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/3104e3531e7de7193ef2011fa133c4ff
+2026-02-06 16:06:51,696 - INFO - ====== WebDriver manager ======
+2026-02-06 16:06:55,342 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:06:55,716 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:06:55,954 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:06:57,659 - INFO - Login page loading
+2026-02-06 16:07:06,154 - INFO - Closing browser
+2026-02-06 16:07:10,265 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=59775): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/904cfbde466c7b14a6b99adf1bbca40c
+2026-02-06 16:07:14,360 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=59775): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/904cfbde466c7b14a6b99adf1bbca40c
+2026-02-06 16:07:18,459 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=59775): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/904cfbde466c7b14a6b99adf1bbca40c
+2026-02-06 16:09:13,239 - INFO - ====== WebDriver manager ======
+2026-02-06 16:09:15,569 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:09:15,729 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:09:15,994 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:09:34,240 - INFO - Closing browser
+2026-02-06 16:09:38,324 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=58317): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/15099241001a974eaf15180cd8ade53b
+2026-02-06 16:09:42,419 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=58317): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/15099241001a974eaf15180cd8ade53b
+2026-02-06 16:09:46,498 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=58317): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/15099241001a974eaf15180cd8ade53b
+2026-02-06 16:09:50,645 - INFO - ====== WebDriver manager ======
+2026-02-06 16:09:54,422 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:09:55,242 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:09:55,665 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:10:02,023 - INFO - Closing browser
+2026-02-06 16:10:06,116 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53916): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/6b447cc9f927a84852f5d226a3b78776
+2026-02-06 16:10:10,200 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53916): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/6b447cc9f927a84852f5d226a3b78776
+2026-02-06 16:10:14,307 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53916): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/6b447cc9f927a84852f5d226a3b78776
+2026-02-06 16:10:18,413 - INFO - ====== WebDriver manager ======
+2026-02-06 16:10:22,860 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:10:23,386 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:10:24,313 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:10:37,392 - INFO - Closing browser
+2026-02-06 16:10:41,478 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=61595): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/f4894ccd3d00e90283c021bd2725881a
+2026-02-06 16:10:45,577 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=61595): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/f4894ccd3d00e90283c021bd2725881a
+2026-02-06 16:10:49,652 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=61595): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/f4894ccd3d00e90283c021bd2725881a
+2026-02-06 16:10:53,775 - INFO - ====== WebDriver manager ======
+2026-02-06 16:10:57,994 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:10:58,398 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:10:58,658 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:11:11,110 - INFO - Closing browser
+2026-02-06 16:11:15,224 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=52005): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/a7577525b021415b846efe4beb40c9c2
+2026-02-06 16:11:19,311 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=52005): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/a7577525b021415b846efe4beb40c9c2
+2026-02-06 16:11:23,391 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=52005): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/a7577525b021415b846efe4beb40c9c2
+2026-02-06 16:11:27,478 - INFO - ====== WebDriver manager ======
+2026-02-06 16:11:30,873 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:11:31,088 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:11:31,330 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:11:33,050 - INFO - Login page loading
+2026-02-06 16:11:41,185 - INFO - Closing browser
+2026-02-06 16:11:45,251 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64361): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/676ad6cc5da2fc950a286dc4a028aa51
+2026-02-06 16:11:49,363 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64361): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/676ad6cc5da2fc950a286dc4a028aa51
+2026-02-06 16:11:53,494 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64361): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/676ad6cc5da2fc950a286dc4a028aa51
+2026-02-06 16:12:09,593 - INFO - ====== WebDriver manager ======
+2026-02-06 16:12:12,681 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:12:13,302 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:12:13,505 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:12:26,179 - INFO - ====== WebDriver manager ======
+2026-02-06 16:12:28,986 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:12:29,208 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:12:29,399 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:12:41,731 - INFO - ====== WebDriver manager ======
+2026-02-06 16:12:44,697 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:12:46,733 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:12:47,248 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:13:00,303 - INFO - ====== WebDriver manager ======
+2026-02-06 16:13:02,876 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:13:03,033 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:13:03,197 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:13:14,823 - INFO - ====== WebDriver manager ======
+2026-02-06 16:13:17,769 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:13:17,983 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-06 16:13:18,281 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-06 16:13:19,938 - INFO - Login page loading
