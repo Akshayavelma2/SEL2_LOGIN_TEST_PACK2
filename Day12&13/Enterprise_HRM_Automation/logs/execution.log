@@ -409,3 +409,969 @@
 2026-02-11 09:27:57,249 - INFO - Get LATEST chromedriver version for google-chrome
 2026-02-11 09:27:57,446 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
 2026-02-11 09:28:48,817 - INFO - Quitting WebDriver
+2026-02-11 09:49:03,784 - INFO - Setting up WebDriver
+2026-02-11 09:49:03,784 - INFO - ====== WebDriver manager ======
+2026-02-11 09:49:07,761 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 09:49:08,863 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 09:49:09,443 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 09:50:00,791 - INFO - Quitting WebDriver
+2026-02-11 09:55:41,923 - INFO - Setting up WebDriver
+2026-02-11 09:55:41,925 - INFO - ====== WebDriver manager ======
+2026-02-11 09:55:44,571 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 09:55:46,948 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 09:55:49,513 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 09:57:01,377 - INFO - Quitting WebDriver
+2026-02-11 09:57:03,876 - INFO - Setting up WebDriver
+2026-02-11 09:57:03,876 - INFO - ====== WebDriver manager ======
+2026-02-11 09:57:06,302 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 09:57:09,389 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 09:57:11,997 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 09:58:37,118 - INFO - Quitting WebDriver
+2026-02-11 09:58:39,606 - INFO - Setting up WebDriver
+2026-02-11 09:58:39,606 - INFO - ====== WebDriver manager ======
+2026-02-11 09:58:42,855 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 09:58:47,678 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 09:58:51,498 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 10:00:22,167 - INFO - Quitting WebDriver
+2026-02-11 10:00:24,688 - INFO - Setting up WebDriver
+2026-02-11 10:00:24,688 - INFO - ====== WebDriver manager ======
+2026-02-11 10:00:27,071 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:00:28,125 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:00:31,171 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 10:01:16,914 - INFO - Quitting WebDriver
+2026-02-11 10:01:19,464 - INFO - Setting up WebDriver
+2026-02-11 10:01:19,464 - INFO - ====== WebDriver manager ======
+2026-02-11 10:01:22,076 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:01:33,403 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:01:37,818 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 10:03:10,719 - INFO - Quitting WebDriver
+2026-02-11 10:03:13,214 - INFO - Setting up WebDriver
+2026-02-11 10:03:13,215 - INFO - ====== WebDriver manager ======
+2026-02-11 10:03:16,304 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:03:20,043 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:03:23,694 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 10:05:26,492 - INFO - Quitting WebDriver
+2026-02-11 10:06:08,556 - INFO - Setting up WebDriver
+2026-02-11 10:06:08,556 - INFO - ====== WebDriver manager ======
+2026-02-11 10:06:11,549 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:09:27,530 - INFO - Setting up WebDriver
+2026-02-11 10:09:27,530 - INFO - ====== WebDriver manager ======
+2026-02-11 10:09:29,886 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:10:01,766 - INFO - Setting up WebDriver
+2026-02-11 10:10:01,779 - INFO - ====== WebDriver manager ======
+2026-02-11 10:10:05,545 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:10:05,749 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:10:05,873 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 10:10:10,958 - INFO - Quitting WebDriver
+2026-02-11 10:10:13,381 - INFO - Setting up WebDriver
+2026-02-11 10:10:13,381 - INFO - ====== WebDriver manager ======
+2026-02-11 10:10:17,363 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:10:17,484 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:10:17,668 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 10:10:24,054 - INFO - Quitting WebDriver
+2026-02-11 10:10:26,448 - INFO - Setting up WebDriver
+2026-02-11 10:10:26,448 - INFO - ====== WebDriver manager ======
+2026-02-11 10:10:28,970 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:10:29,138 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:10:29,387 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 10:10:33,787 - INFO - Quitting WebDriver
+2026-02-11 10:10:36,141 - INFO - Setting up WebDriver
+2026-02-11 10:10:36,141 - INFO - ====== WebDriver manager ======
+2026-02-11 10:10:38,548 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:10:38,807 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:10:39,019 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 10:10:43,112 - INFO - Quitting WebDriver
+2026-02-11 10:31:05,314 - INFO - Setting up WebDriver
+2026-02-11 10:31:05,314 - INFO - ====== WebDriver manager ======
+2026-02-11 10:31:06,553 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:31:06,803 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:31:07,528 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 10:33:08,011 - INFO - Quitting WebDriver
+2026-02-11 10:33:10,276 - INFO - Setting up WebDriver
+2026-02-11 10:33:10,276 - INFO - ====== WebDriver manager ======
+2026-02-11 10:33:11,384 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:33:12,812 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:33:25,699 - INFO - Setting up WebDriver
+2026-02-11 10:33:25,699 - INFO - ====== WebDriver manager ======
+2026-02-11 10:33:26,780 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:33:27,037 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:33:30,013 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 10:35:31,391 - INFO - Quitting WebDriver
+2026-02-11 10:47:56,825 - INFO - Setting up WebDriver
+2026-02-11 10:47:56,825 - INFO - ====== WebDriver manager ======
+2026-02-11 10:47:58,656 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:48:03,954 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:48:09,221 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 10:48:17,471 - INFO - Quitting WebDriver
+2026-02-11 10:48:19,568 - INFO - Setting up WebDriver
+2026-02-11 10:48:19,568 - INFO - ====== WebDriver manager ======
+2026-02-11 10:48:21,291 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:48:25,978 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:49:39,649 - INFO - Setting up WebDriver
+2026-02-11 10:49:39,649 - INFO - ====== WebDriver manager ======
+2026-02-11 10:49:42,238 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:49:50,292 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:49:57,514 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 10:52:01,911 - INFO - Quitting WebDriver
+2026-02-11 10:52:08,060 - INFO - Setting up WebDriver
+2026-02-11 10:52:08,060 - INFO - ====== WebDriver manager ======
+2026-02-11 10:52:09,382 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:52:11,806 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:52:18,202 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 10:54:19,875 - INFO - Quitting WebDriver
+2026-02-11 10:56:19,901 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPConnectionPool(host='localhost', port=59904): Read timed out. (read timeout=120)")': /session/591c5d33e1be9310102cebb1f4b35092
+2026-02-11 10:57:21,919 - INFO - Setting up WebDriver
+2026-02-11 10:57:21,919 - INFO - ====== WebDriver manager ======
+2026-02-11 10:57:23,093 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:57:24,909 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:57:26,370 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 10:59:19,007 - INFO - Quitting WebDriver
+2026-02-11 10:59:21,620 - INFO - Setting up WebDriver
+2026-02-11 10:59:21,620 - INFO - ====== WebDriver manager ======
+2026-02-11 10:59:22,873 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:59:31,626 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 10:59:34,558 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:01:45,462 - INFO - Quitting WebDriver
+2026-02-11 11:01:47,790 - INFO - Setting up WebDriver
+2026-02-11 11:01:47,791 - INFO - ====== WebDriver manager ======
+2026-02-11 11:01:48,914 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:01:53,701 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:02:03,537 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:04:05,152 - INFO - Quitting WebDriver
+2026-02-11 11:05:07,331 - INFO - Setting up WebDriver
+2026-02-11 11:05:07,332 - INFO - ====== WebDriver manager ======
+2026-02-11 11:05:08,493 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:05:12,251 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:05:16,228 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:07:17,707 - INFO - Quitting WebDriver
+2026-02-11 11:07:45,493 - INFO - Setting up WebDriver
+2026-02-11 11:07:45,494 - INFO - ====== WebDriver manager ======
+2026-02-11 11:07:46,968 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:07:47,961 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:07:48,516 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:09:11,110 - INFO - Quitting WebDriver
+2026-02-11 11:09:13,493 - INFO - Setting up WebDriver
+2026-02-11 11:09:13,493 - INFO - ====== WebDriver manager ======
+2026-02-11 11:09:14,818 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:09:16,038 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:09:16,496 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:11:25,206 - INFO - Quitting WebDriver
+2026-02-11 11:11:27,516 - INFO - Setting up WebDriver
+2026-02-11 11:11:27,516 - INFO - ====== WebDriver manager ======
+2026-02-11 11:11:28,805 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:11:43,527 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:11:46,255 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:13:04,505 - INFO - Quitting WebDriver
+2026-02-11 11:13:06,693 - INFO - Setting up WebDriver
+2026-02-11 11:13:06,693 - INFO - ====== WebDriver manager ======
+2026-02-11 11:13:07,889 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:13:09,672 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:13:10,007 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:13:13,432 - INFO - Quitting WebDriver
+2026-02-11 11:13:15,575 - INFO - Setting up WebDriver
+2026-02-11 11:13:15,575 - INFO - ====== WebDriver manager ======
+2026-02-11 11:13:16,894 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:13:19,035 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:13:20,890 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:13:23,988 - INFO - Quitting WebDriver
+2026-02-11 11:13:26,116 - INFO - Setting up WebDriver
+2026-02-11 11:13:26,116 - INFO - ====== WebDriver manager ======
+2026-02-11 11:13:27,369 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:13:30,322 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:13:31,653 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:13:34,519 - INFO - Quitting WebDriver
+2026-02-11 11:13:55,228 - INFO - Setting up WebDriver
+2026-02-11 11:13:55,228 - INFO - ====== WebDriver manager ======
+2026-02-11 11:13:56,342 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:14:03,716 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:14:05,825 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:16:07,577 - INFO - Quitting WebDriver
+2026-02-11 11:17:51,771 - INFO - Setting up WebDriver
+2026-02-11 11:17:51,771 - INFO - ====== WebDriver manager ======
+2026-02-11 11:17:52,865 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:17:55,712 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:17:59,394 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:20:00,868 - INFO - Quitting WebDriver
+2026-02-11 11:20:23,519 - INFO - Setting up WebDriver
+2026-02-11 11:20:23,519 - INFO - ====== WebDriver manager ======
+2026-02-11 11:20:24,602 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:20:35,150 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:20:39,238 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:22:40,602 - INFO - Quitting WebDriver
+2026-02-11 11:22:50,953 - INFO - Setting up WebDriver
+2026-02-11 11:22:50,953 - INFO - ====== WebDriver manager ======
+2026-02-11 11:22:52,040 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:22:58,060 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:23:03,114 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:23:52,091 - INFO - Quitting WebDriver
+2026-02-11 11:23:54,224 - INFO - Setting up WebDriver
+2026-02-11 11:23:54,224 - INFO - ====== WebDriver manager ======
+2026-02-11 11:23:55,647 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:23:57,648 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:24:21,005 - INFO - Setting up WebDriver
+2026-02-11 11:24:21,006 - INFO - ====== WebDriver manager ======
+2026-02-11 11:24:22,178 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:24:30,852 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:24:43,846 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:24:47,333 - INFO - Quitting WebDriver
+2026-02-11 11:24:49,447 - INFO - Setting up WebDriver
+2026-02-11 11:24:49,447 - INFO - ====== WebDriver manager ======
+2026-02-11 11:24:50,894 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:24:59,566 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:25:02,802 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:25:22,120 - INFO - Quitting WebDriver
+2026-02-11 11:25:24,269 - INFO - Setting up WebDriver
+2026-02-11 11:25:24,269 - INFO - ====== WebDriver manager ======
+2026-02-11 11:25:25,408 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:25:27,062 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:25:41,711 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:25:50,046 - INFO - Quitting WebDriver
+2026-02-11 11:25:52,202 - INFO - Setting up WebDriver
+2026-02-11 11:25:52,202 - INFO - ====== WebDriver manager ======
+2026-02-11 11:25:53,604 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:25:55,891 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:25:57,089 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:25:58,831 - INFO - Setting up WebDriver
+2026-02-11 11:25:58,847 - INFO - ====== WebDriver manager ======
+2026-02-11 11:25:59,988 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:26:04,745 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:26:10,674 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:26:15,865 - INFO - Quitting WebDriver
+2026-02-11 11:26:17,943 - INFO - Setting up WebDriver
+2026-02-11 11:26:17,943 - INFO - ====== WebDriver manager ======
+2026-02-11 11:26:19,284 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:26:21,352 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:26:22,483 - INFO - Setting up WebDriver
+2026-02-11 11:26:22,484 - INFO - ====== WebDriver manager ======
+2026-02-11 11:26:23,558 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:26:26,140 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:26:27,438 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:26:30,233 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:28:27,502 - INFO - Quitting WebDriver
+2026-02-11 11:28:31,923 - INFO - Quitting WebDriver
+2026-02-11 11:29:20,135 - INFO - Setting up WebDriver
+2026-02-11 11:29:20,135 - INFO - ====== WebDriver manager ======
+2026-02-11 11:29:21,256 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:29:24,749 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:29:28,660 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:29:30,605 - INFO - Setting up WebDriver
+2026-02-11 11:29:30,605 - INFO - ====== WebDriver manager ======
+2026-02-11 11:29:31,863 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:29:34,186 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:29:40,533 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:31:30,067 - INFO - Quitting WebDriver
+2026-02-11 11:32:00,677 - INFO - Setting up WebDriver
+2026-02-11 11:32:00,678 - INFO - ====== WebDriver manager ======
+2026-02-11 11:32:01,948 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:32:13,021 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:32:14,910 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:32:17,564 - INFO - Quitting WebDriver
+2026-02-11 11:32:19,813 - INFO - Setting up WebDriver
+2026-02-11 11:32:19,813 - INFO - ====== WebDriver manager ======
+2026-02-11 11:32:20,955 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:32:23,778 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:32:24,740 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:34:16,277 - INFO - Quitting WebDriver
+2026-02-11 11:34:26,171 - INFO - Quitting WebDriver
+2026-02-11 11:34:28,837 - INFO - Setting up WebDriver
+2026-02-11 11:34:28,837 - INFO - ====== WebDriver manager ======
+2026-02-11 11:34:29,981 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:34:30,752 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:34:31,037 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:35:08,144 - INFO - Setting up WebDriver
+2026-02-11 11:35:08,144 - INFO - ====== WebDriver manager ======
+2026-02-11 11:35:09,317 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:35:10,626 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:35:13,431 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:36:11,516 - INFO - Quitting WebDriver
+2026-02-11 11:36:11,631 - INFO - Quitting WebDriver
+2026-02-11 11:36:13,773 - INFO - Setting up WebDriver
+2026-02-11 11:36:13,773 - INFO - ====== WebDriver manager ======
+2026-02-11 11:36:13,886 - INFO - Setting up WebDriver
+2026-02-11 11:36:13,886 - INFO - ====== WebDriver manager ======
+2026-02-11 11:36:15,266 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:36:15,362 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:36:15,700 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:36:15,801 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:36:16,182 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:36:16,357 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:37:50,902 - INFO - Quitting WebDriver
+2026-02-11 11:37:53,102 - INFO - Setting up WebDriver
+2026-02-11 11:37:53,102 - INFO - ====== WebDriver manager ======
+2026-02-11 11:37:54,301 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:37:58,484 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:37:58,654 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:38:01,350 - INFO - Quitting WebDriver
+2026-02-11 11:38:03,599 - INFO - Setting up WebDriver
+2026-02-11 11:38:03,599 - INFO - ====== WebDriver manager ======
+2026-02-11 11:38:04,813 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:38:04,929 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:38:05,034 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:38:38,227 - INFO - Quitting WebDriver
+2026-02-11 11:38:40,470 - INFO - Setting up WebDriver
+2026-02-11 11:38:40,470 - INFO - ====== WebDriver manager ======
+2026-02-11 11:38:41,757 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:38:41,852 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:38:41,963 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:38:58,744 - INFO - Quitting WebDriver
+2026-02-11 11:39:00,908 - INFO - Setting up WebDriver
+2026-02-11 11:39:00,908 - INFO - ====== WebDriver manager ======
+2026-02-11 11:39:02,465 - INFO - Quitting WebDriver
+2026-02-11 11:39:02,475 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:39:02,686 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:39:02,978 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:39:04,545 - INFO - Setting up WebDriver
+2026-02-11 11:39:04,546 - INFO - ====== WebDriver manager ======
+2026-02-11 11:39:05,845 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:39:06,079 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:39:06,263 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:39:07,301 - INFO - Quitting WebDriver
+2026-02-11 11:39:09,280 - INFO - Quitting WebDriver
+2026-02-11 11:39:09,744 - INFO - Setting up WebDriver
+2026-02-11 11:39:09,744 - INFO - ====== WebDriver manager ======
+2026-02-11 11:39:11,000 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:39:11,138 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:39:11,266 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:39:14,689 - INFO - Quitting WebDriver
+2026-02-11 11:39:16,811 - INFO - Setting up WebDriver
+2026-02-11 11:39:16,811 - INFO - ====== WebDriver manager ======
+2026-02-11 11:39:18,000 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:39:18,121 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:39:18,207 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:39:21,165 - INFO - Quitting WebDriver
+2026-02-11 11:39:23,306 - INFO - Setting up WebDriver
+2026-02-11 11:39:23,306 - INFO - ====== WebDriver manager ======
+2026-02-11 11:39:24,550 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:40:20,273 - INFO - Setting up WebDriver
+2026-02-11 11:40:20,274 - INFO - ====== WebDriver manager ======
+2026-02-11 11:40:21,369 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:40:21,505 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:40:21,569 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:41:33,804 - INFO - Quitting WebDriver
+2026-02-11 11:41:36,108 - INFO - Setting up WebDriver
+2026-02-11 11:41:36,108 - INFO - ====== WebDriver manager ======
+2026-02-11 11:41:37,241 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:41:37,504 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:41:37,824 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:43:21,960 - INFO - Quitting WebDriver
+2026-02-11 11:43:24,222 - INFO - Setting up WebDriver
+2026-02-11 11:43:24,222 - INFO - ====== WebDriver manager ======
+2026-02-11 11:43:25,425 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:43:25,527 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:43:25,638 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:45:02,010 - INFO - Quitting WebDriver
+2026-02-11 11:45:04,353 - INFO - Setting up WebDriver
+2026-02-11 11:45:04,353 - INFO - ====== WebDriver manager ======
+2026-02-11 11:45:05,509 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:45:05,676 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:45:07,069 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:47:02,640 - INFO - Quitting WebDriver
+2026-02-11 11:47:05,082 - INFO - Setting up WebDriver
+2026-02-11 11:47:05,082 - INFO - ====== WebDriver manager ======
+2026-02-11 11:47:07,697 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:47:07,807 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:47:07,982 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:48:27,806 - INFO - Quitting WebDriver
+2026-02-11 11:48:30,301 - INFO - Setting up WebDriver
+2026-02-11 11:48:30,303 - INFO - ====== WebDriver manager ======
+2026-02-11 11:48:32,808 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:48:32,953 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:48:33,836 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:50:39,720 - INFO - Quitting WebDriver
+2026-02-11 11:50:42,193 - INFO - Setting up WebDriver
+2026-02-11 11:50:42,193 - INFO - ====== WebDriver manager ======
+2026-02-11 11:50:45,111 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:50:45,222 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:50:45,318 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:53:43,340 - INFO - Quitting WebDriver
+2026-02-11 11:53:45,781 - INFO - Setting up WebDriver
+2026-02-11 11:53:45,781 - INFO - ====== WebDriver manager ======
+2026-02-11 11:53:48,478 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:53:48,812 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:54:04,008 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:56:06,257 - INFO - Quitting WebDriver
+2026-02-11 11:56:31,825 - INFO - Setting up WebDriver
+2026-02-11 11:56:31,825 - INFO - ====== WebDriver manager ======
+2026-02-11 11:56:34,739 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:56:35,213 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:56:35,627 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 11:59:07,234 - INFO - Quitting WebDriver
+2026-02-11 11:59:09,759 - INFO - Setting up WebDriver
+2026-02-11 11:59:09,759 - INFO - ====== WebDriver manager ======
+2026-02-11 11:59:12,464 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:59:12,719 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 11:59:12,838 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 12:00:28,083 - INFO - Quitting WebDriver
+2026-02-11 12:00:30,524 - INFO - Setting up WebDriver
+2026-02-11 12:00:30,524 - INFO - ====== WebDriver manager ======
+2026-02-11 12:00:33,480 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 12:00:33,617 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 12:00:33,766 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 12:02:29,058 - INFO - Quitting WebDriver
+2026-02-11 12:02:31,774 - INFO - Setting up WebDriver
+2026-02-11 12:02:31,774 - INFO - ====== WebDriver manager ======
+2026-02-11 12:02:34,387 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 12:02:34,540 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 12:02:34,649 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 12:04:00,717 - INFO - Quitting WebDriver
+2026-02-11 12:18:13,039 - INFO - Setting up WebDriver
+2026-02-11 12:18:13,039 - INFO - ====== WebDriver manager ======
+2026-02-11 12:18:16,096 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 12:18:17,271 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 12:18:17,513 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 12:20:20,577 - INFO - Quitting WebDriver
+2026-02-11 12:20:43,467 - INFO - Setting up WebDriver
+2026-02-11 12:20:43,467 - INFO - ====== WebDriver manager ======
+2026-02-11 12:20:45,808 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 12:20:45,907 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 12:20:46,422 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 12:23:02,912 - INFO - Quitting WebDriver
+2026-02-11 12:23:05,568 - INFO - Setting up WebDriver
+2026-02-11 12:23:05,571 - INFO - ====== WebDriver manager ======
+2026-02-11 12:23:08,112 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 12:23:08,197 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 12:23:08,300 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 12:25:32,044 - INFO - Quitting WebDriver
+2026-02-11 12:25:34,587 - INFO - Setting up WebDriver
+2026-02-11 12:25:34,587 - INFO - ====== WebDriver manager ======
+2026-02-11 12:25:37,269 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 12:25:38,495 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 12:25:38,619 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 12:25:55,496 - INFO - Quitting WebDriver
+2026-02-11 12:25:57,909 - INFO - Setting up WebDriver
+2026-02-11 12:25:57,909 - INFO - ====== WebDriver manager ======
+2026-02-11 12:25:59,662 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:08:46,377 - INFO - Setting up WebDriver
+2026-02-11 13:08:46,377 - INFO - ====== WebDriver manager ======
+2026-02-11 13:08:50,309 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:08:50,434 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:08:50,526 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 13:09:11,003 - INFO - Quitting WebDriver
+2026-02-11 13:09:13,228 - INFO - Setting up WebDriver
+2026-02-11 13:09:13,228 - INFO - ====== WebDriver manager ======
+2026-02-11 13:09:15,346 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:09:15,451 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:09:15,578 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 13:09:18,841 - INFO - Quitting WebDriver
+2026-02-11 13:09:20,997 - INFO - Setting up WebDriver
+2026-02-11 13:09:20,999 - INFO - ====== WebDriver manager ======
+2026-02-11 13:09:22,800 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:09:22,894 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:09:22,989 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 13:09:26,092 - INFO - Quitting WebDriver
+2026-02-11 13:09:28,253 - INFO - Setting up WebDriver
+2026-02-11 13:09:28,253 - INFO - ====== WebDriver manager ======
+2026-02-11 13:09:30,017 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:09:30,128 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:09:30,229 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 13:09:34,369 - INFO - Quitting WebDriver
+2026-02-11 13:09:36,568 - INFO - Setting up WebDriver
+2026-02-11 13:09:36,568 - INFO - ====== WebDriver manager ======
+2026-02-11 13:09:38,426 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:09:38,612 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:09:38,731 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 13:09:41,833 - INFO - Quitting WebDriver
+2026-02-11 13:09:44,029 - INFO - Setting up WebDriver
+2026-02-11 13:09:44,029 - INFO - ====== WebDriver manager ======
+2026-02-11 13:09:45,608 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:09:45,676 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:09:45,772 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 13:09:49,937 - INFO - Quitting WebDriver
+2026-02-11 13:09:52,098 - INFO - Setting up WebDriver
+2026-02-11 13:09:52,098 - INFO - ====== WebDriver manager ======
+2026-02-11 13:09:53,612 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:09:53,723 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:09:53,819 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 13:10:00,760 - INFO - Quitting WebDriver
+2026-02-11 13:10:09,926 - INFO - Setting up WebDriver
+2026-02-11 13:10:09,926 - INFO - ====== WebDriver manager ======
+2026-02-11 13:10:11,302 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:10:11,446 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:10:11,557 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 13:11:01,100 - INFO - Quitting WebDriver
+2026-02-11 13:11:03,600 - INFO - Setting up WebDriver
+2026-02-11 13:11:03,600 - INFO - ====== WebDriver manager ======
+2026-02-11 13:11:06,607 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:11:06,767 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:11:06,863 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 13:11:35,446 - INFO - Quitting WebDriver
+2026-02-11 13:11:37,936 - INFO - Setting up WebDriver
+2026-02-11 13:11:37,936 - INFO - ====== WebDriver manager ======
+2026-02-11 13:11:41,460 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:11:41,761 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:11:41,978 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 13:12:13,692 - INFO - Quitting WebDriver
+2026-02-11 13:12:16,210 - INFO - Setting up WebDriver
+2026-02-11 13:12:16,210 - INFO - ====== WebDriver manager ======
+2026-02-11 13:12:19,066 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:12:19,184 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:12:21,353 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 13:12:52,404 - INFO - Quitting WebDriver
+2026-02-11 13:12:54,993 - INFO - Setting up WebDriver
+2026-02-11 13:12:54,993 - INFO - ====== WebDriver manager ======
+2026-02-11 13:12:58,289 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:12:58,646 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:12:58,940 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 13:13:41,101 - INFO - Quitting WebDriver
+2026-02-11 13:13:43,606 - INFO - Setting up WebDriver
+2026-02-11 13:13:43,606 - INFO - ====== WebDriver manager ======
+2026-02-11 13:13:47,239 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:13:47,607 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:13:47,937 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 13:14:56,344 - INFO - Quitting WebDriver
+2026-02-11 13:14:58,910 - INFO - Setting up WebDriver
+2026-02-11 13:14:58,912 - INFO - ====== WebDriver manager ======
+2026-02-11 13:15:01,646 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:15:04,668 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:15:05,062 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 13:15:09,872 - INFO - Quitting WebDriver
+2026-02-11 13:15:12,082 - INFO - Setting up WebDriver
+2026-02-11 13:15:12,082 - INFO - ====== WebDriver manager ======
+2026-02-11 13:15:15,802 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:15:16,580 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:15:17,184 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 13:15:22,595 - INFO - Quitting WebDriver
+2026-02-11 13:15:24,856 - INFO - Setting up WebDriver
+2026-02-11 13:15:24,856 - INFO - ====== WebDriver manager ======
+2026-02-11 13:15:28,542 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:15:28,971 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:15:29,169 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 13:15:33,766 - INFO - Quitting WebDriver
+2026-02-11 13:15:36,109 - INFO - Setting up WebDriver
+2026-02-11 13:15:36,109 - INFO - ====== WebDriver manager ======
+2026-02-11 13:15:39,419 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:15:40,996 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:15:43,736 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 13:16:24,551 - INFO - Quitting WebDriver
+2026-02-11 13:16:27,093 - INFO - Setting up WebDriver
+2026-02-11 13:16:27,093 - INFO - ====== WebDriver manager ======
+2026-02-11 13:16:31,050 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:16:32,105 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:16:32,912 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 13:17:24,195 - INFO - Quitting WebDriver
+2026-02-11 13:17:26,500 - INFO - Setting up WebDriver
+2026-02-11 13:17:26,500 - INFO - ====== WebDriver manager ======
+2026-02-11 13:17:29,783 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:17:30,435 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-11 13:17:30,963 - INFO - Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-11 13:17:36,238 - INFO - Quitting WebDriver
+2026-02-11 14:44:00,915 | INFO | root | Setting up the Chrome WebDriver
+2026-02-11 14:45:19,098 | WARNING | selenium.webdriver.common.selenium_manager | Error sending stats to Plausible: error sending request for url (https://plausible.io/api/event)
+2026-02-11 14:45:20,547 | INFO | root | This is test_dashboard_UI
+2026-02-11 14:46:13,164 | INFO | root | This is login_actions
+2026-02-11 14:46:49,963 | INFO | root | This is login_actions
+2026-02-11 14:46:55,473 | INFO | root | This is test_dashboard_navigation
+2026-02-11 14:47:32,988 | INFO | root | This is dashboard_actions2
+2026-02-11 14:47:33,017 | INFO | root | This is test_dashboard_navigation
+2026-02-11 14:47:57,609 | INFO | root | This is dashboard_actions2
+2026-02-11 14:47:57,640 | INFO | root | This is test_dashboard_navigation
+2026-02-11 14:48:30,238 | INFO | root | This is dashboard_actions2
+2026-02-11 14:48:30,270 | INFO | root | This is test_dashboard_navigation
+2026-02-11 14:48:56,545 | INFO | root | This is dashboard_actions2
+2026-02-11 14:48:56,576 | INFO | root | This is test_dashboard_navigation
+2026-02-11 14:49:24,674 | INFO | root | This is dashboard_actions2
+2026-02-11 14:49:24,687 | INFO | root | This is test_dashboard_navigation
+2026-02-11 14:50:08,107 | INFO | root | This is dashboard_actions2
+2026-02-11 14:50:08,141 | INFO | root | This is test_dashboard_navigation
+2026-02-11 14:50:43,522 | INFO | root | This is dashboard_actions2
+2026-02-11 14:50:43,546 | INFO | root | This is test_dashboard_navigation
+2026-02-11 14:51:23,801 | INFO | root | This is dashboard_actions2
+2026-02-11 14:51:23,819 | INFO | root | This is test_dashboard_navigation
+2026-02-11 14:52:03,087 | INFO | root | This is dashboard_actions2
+2026-02-11 14:52:03,121 | INFO | root | This is test_dashboard_navigation
+2026-02-11 14:52:44,371 | INFO | root | This is dashboard_actions2
+2026-02-11 14:52:44,402 | INFO | root | This is test_dashboard_navigation
+2026-02-11 14:53:24,013 | INFO | root | This is dashboard_actions2
+2026-02-11 14:53:24,046 | INFO | root | This is test_dashboard_navigation
+2026-02-11 14:53:50,955 | INFO | root | This is dashboard_actions2
+2026-02-11 14:53:50,974 | INFO | root | This is test_invalid_login
+2026-02-11 14:54:04,414 | INFO | root | This is login_actions
+2026-02-11 14:54:19,535 | INFO | root | This is test_invalid_login
+2026-02-11 14:54:33,585 | INFO | root | This is login_actions
+2026-02-11 14:54:48,698 | INFO | root | This is test_login_flow
+2026-02-11 14:55:00,246 | INFO | root | This is login_actions
+2026-02-11 15:02:55,560 | INFO | root | Setting up the Chrome WebDriver
+2026-02-11 15:03:19,043 | INFO | root | This is login_actions
+2026-02-11 15:03:24,178 | INFO | root | Starting dashboard UI elements test
+2026-02-11 15:03:24,178 | INFO | root | This is dashboard_actions2
+2026-02-11 15:03:43,881 | INFO | root | This is dashboard_actions
+2026-02-11 15:03:44,232 | INFO | root | This is test_dashboard_navigation
+2026-02-11 15:04:25,105 | INFO | root | This is dashboard_actions2
+2026-02-11 15:04:25,227 | INFO | root | This is test_dashboard_navigation
+2026-02-11 15:04:52,326 | INFO | root | This is dashboard_actions2
+2026-02-11 15:04:52,432 | INFO | root | This is test_dashboard_navigation
+2026-02-11 15:05:05,741 | INFO | root | This is dashboard_actions2
+2026-02-11 15:05:05,850 | INFO | root | This is test_dashboard_navigation
+2026-02-11 15:05:18,214 | INFO | root | This is dashboard_actions2
+2026-02-11 15:05:18,326 | INFO | root | This is test_dashboard_navigation
+2026-02-11 15:05:27,849 | INFO | root | This is dashboard_actions2
+2026-02-11 15:05:27,963 | INFO | root | This is test_dashboard_navigation
+2026-02-11 15:05:39,058 | INFO | root | This is dashboard_actions2
+2026-02-11 15:05:39,122 | INFO | root | This is test_dashboard_navigation
+2026-02-11 15:05:57,955 | INFO | root | This is dashboard_actions2
+2026-02-11 15:05:58,072 | INFO | root | This is test_dashboard_navigation
+2026-02-11 15:06:12,578 | INFO | root | This is dashboard_actions2
+2026-02-11 15:06:12,694 | INFO | root | This is test_dashboard_navigation
+2026-02-11 15:06:23,323 | INFO | root | This is dashboard_actions2
+2026-02-11 15:06:23,392 | INFO | root | This is test_dashboard_navigation
+2026-02-11 15:06:34,752 | INFO | root | This is dashboard_actions2
+2026-02-11 15:06:34,857 | INFO | root | This is test_dashboard_navigation
+2026-02-11 15:06:48,144 | INFO | root | This is dashboard_actions2
+2026-02-11 15:06:48,269 | INFO | root | This is test_dashboard_navigation
+2026-02-11 15:06:59,879 | INFO | root | This is dashboard_actions2
+2026-02-11 15:06:59,955 | INFO | root | Starting invalid login test
+2026-02-11 15:07:04,092 | INFO | root | This is login_actions
+2026-02-11 15:07:19,744 | INFO | root | Starting invalid login test
+2026-02-11 15:07:24,637 | INFO | root | This is login_actions
+2026-02-11 15:07:40,044 | INFO | root | Starting invalid login test
+2026-02-11 15:07:44,274 | INFO | root | This is login_actions
+2026-02-11 15:07:59,560 | INFO | root | Starting invalid login test
+2026-02-11 15:08:04,848 | INFO | root | This is login_actions
+2026-02-11 15:28:08,025 | INFO | root | Setting up the Chrome WebDriver
+2026-02-11 15:29:02,515 | INFO | root | This is login_actions
+2026-02-11 15:29:16,096 | INFO | root | Starting dashboard UI elements test
+2026-02-11 15:29:16,096 | INFO | root | This is dashboard_actions2
+2026-02-11 15:29:43,412 | INFO | root | This is dashboard_actions
+2026-02-11 15:29:43,712 | INFO | root | This is test_dashboard_navigation
+2026-02-11 15:31:32,360 | INFO | root | This is test_dashboard_navigation
+2026-02-11 15:32:13,988 | INFO | root | This is test_dashboard_navigation
+2026-02-11 15:32:50,745 | INFO | root | This is test_dashboard_navigation
+2026-02-11 15:33:36,374 | INFO | root | This is test_dashboard_navigation
+2026-02-11 15:34:08,696 | INFO | root | This is test_dashboard_navigation
+2026-02-11 15:34:59,335 | INFO | root | Setting up the Chrome WebDriver
+2026-02-11 15:37:08,389 | INFO | root | Starting invalid login test
+2026-02-11 15:39:08,938 | INFO | root | Starting invalid login test
+2026-02-12 09:40:17,312 | INFO | root | Setting up the Chrome WebDriver
+2026-02-12 09:40:33,388 | INFO | root | This is login_actions
+2026-02-12 09:40:37,948 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:40:47,775 | INFO | root | This is dashboard_actions2
+2026-02-12 09:40:47,830 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:41:01,377 | INFO | root | This is dashboard_actions2
+2026-02-12 09:41:01,460 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:41:15,728 | INFO | root | This is dashboard_actions2
+2026-02-12 09:41:15,841 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:41:34,606 | INFO | root | This is dashboard_actions2
+2026-02-12 09:41:34,668 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:41:55,723 | INFO | root | This is dashboard_actions2
+2026-02-12 09:41:55,788 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:42:14,972 | INFO | root | This is dashboard_actions2
+2026-02-12 09:42:15,032 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:42:33,493 | INFO | root | This is dashboard_actions2
+2026-02-12 09:42:33,568 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:42:41,426 | INFO | root | This is dashboard_actions2
+2026-02-12 09:42:41,490 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:42:50,620 | INFO | root | This is dashboard_actions2
+2026-02-12 09:42:50,685 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:43:00,381 | INFO | root | This is dashboard_actions2
+2026-02-12 09:43:00,448 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:43:13,536 | INFO | root | This is dashboard_actions2
+2026-02-12 09:43:13,608 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:43:28,238 | INFO | root | This is dashboard_actions2
+2026-02-12 09:45:07,167 | INFO | root | Setting up the Chrome WebDriver
+2026-02-12 09:45:21,483 | INFO | root | This is login_actions
+2026-02-12 09:45:24,862 | INFO | root | Starting dashboard UI elements test
+2026-02-12 09:45:24,862 | INFO | root | This is dashboard_actions2
+2026-02-12 09:45:32,167 | INFO | root | This is dashboard_actions
+2026-02-12 09:45:32,396 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:45:50,662 | INFO | root | This is dashboard_actions2
+2026-02-12 09:45:50,739 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:46:15,551 | INFO | root | This is dashboard_actions2
+2026-02-12 09:46:15,616 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:46:36,760 | INFO | root | This is dashboard_actions2
+2026-02-12 09:46:36,854 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:46:54,498 | INFO | root | This is dashboard_actions2
+2026-02-12 09:46:54,567 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:47:10,008 | INFO | root | This is dashboard_actions2
+2026-02-12 09:47:10,064 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:47:30,209 | INFO | root | This is dashboard_actions2
+2026-02-12 09:47:30,278 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:47:52,671 | INFO | root | This is dashboard_actions2
+2026-02-12 09:47:52,726 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:48:12,068 | INFO | root | This is dashboard_actions2
+2026-02-12 09:48:12,133 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:48:32,340 | INFO | root | This is dashboard_actions2
+2026-02-12 09:48:32,415 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:48:59,294 | INFO | root | This is dashboard_actions2
+2026-02-12 09:48:59,362 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:49:30,966 | INFO | root | This is dashboard_actions2
+2026-02-12 09:49:31,038 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:49:54,112 | INFO | root | This is dashboard_actions2
+2026-02-12 09:49:54,188 | INFO | root | Starting invalid login test
+2026-02-12 09:50:05,405 | INFO | root | This is login_actions
+2026-02-12 09:50:21,354 | INFO | root | Starting invalid login test
+2026-02-12 09:50:35,125 | INFO | root | This is login_actions
+2026-02-12 09:50:50,679 | INFO | root | Starting invalid login test
+2026-02-12 09:51:07,387 | INFO | root | This is login_actions
+2026-02-12 09:51:22,863 | INFO | root | Starting invalid login test
+2026-02-12 09:51:36,073 | INFO | root | This is login_actions
+2026-02-12 09:57:05,785 | INFO | root | Setting up the Chrome WebDriver
+2026-02-12 09:57:21,381 | INFO | root | Starting login action
+2026-02-12 09:57:27,396 | INFO | root | Starting dashboard UI elements test
+2026-02-12 09:57:27,396 | INFO | root | This is dashboard_actions2
+2026-02-12 09:57:46,202 | INFO | root | This is dashboard_actions
+2026-02-12 09:57:46,399 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:58:14,905 | INFO | root | This is dashboard_actions2
+2026-02-12 09:58:14,971 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:58:43,481 | INFO | root | This is dashboard_actions2
+2026-02-12 09:58:43,560 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:59:17,307 | INFO | root | This is dashboard_actions2
+2026-02-12 09:59:17,437 | INFO | root | This is test_dashboard_navigation
+2026-02-12 09:59:48,333 | INFO | root | This is dashboard_actions2
+2026-02-12 09:59:48,402 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:00:15,265 | INFO | root | This is dashboard_actions2
+2026-02-12 10:00:15,337 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:00:52,687 | INFO | root | This is dashboard_actions2
+2026-02-12 10:00:52,752 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:01:19,787 | INFO | root | This is dashboard_actions2
+2026-02-12 10:01:19,853 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:01:50,576 | INFO | root | This is dashboard_actions2
+2026-02-12 10:01:50,664 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:02:16,802 | INFO | root | This is dashboard_actions2
+2026-02-12 10:02:16,892 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:02:47,562 | INFO | root | This is dashboard_actions2
+2026-02-12 10:02:47,622 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:03:14,893 | INFO | root | This is dashboard_actions2
+2026-02-12 10:03:14,951 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:03:43,334 | INFO | root | This is dashboard_actions2
+2026-02-12 10:03:43,409 | INFO | root | Starting invalid login test
+2026-02-12 10:04:03,351 | INFO | root | Starting login action
+2026-02-12 10:04:18,750 | INFO | root | Not on login page. Navigating back to login.
+2026-02-12 10:04:39,502 | INFO | root | Starting invalid login test
+2026-02-12 10:04:44,735 | INFO | root | Starting login action
+2026-02-12 10:05:00,016 | INFO | root | Not on login page. Navigating back to login.
+2026-02-12 10:05:18,294 | INFO | root | Starting valid login test
+2026-02-12 10:05:21,881 | INFO | root | Starting login action
+2026-02-12 10:05:37,304 | INFO | root | Not on login page. Navigating back to login.
+2026-02-12 10:08:01,079 | INFO | root | Setting up the Chrome WebDriver
+2026-02-12 10:08:16,224 | INFO | root | Starting login action
+2026-02-12 10:08:19,142 | INFO | root | Starting dashboard UI elements test
+2026-02-12 10:08:19,142 | INFO | root | This is dashboard_actions2
+2026-02-12 10:08:28,044 | INFO | root | This is dashboard_actions
+2026-02-12 10:08:28,340 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:08:45,554 | INFO | root | This is dashboard_actions2
+2026-02-12 10:08:45,615 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:09:11,415 | INFO | root | This is dashboard_actions2
+2026-02-12 10:09:11,478 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:09:41,024 | INFO | root | This is dashboard_actions2
+2026-02-12 10:09:41,083 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:10:11,544 | INFO | root | This is dashboard_actions2
+2026-02-12 10:10:11,603 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:10:40,634 | INFO | root | This is dashboard_actions2
+2026-02-12 10:10:40,705 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:11:11,796 | INFO | root | This is dashboard_actions2
+2026-02-12 10:11:11,909 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:11:56,363 | INFO | root | This is dashboard_actions2
+2026-02-12 10:11:56,469 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:12:20,707 | INFO | root | This is dashboard_actions2
+2026-02-12 10:12:20,900 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:12:38,341 | INFO | root | This is dashboard_actions2
+2026-02-12 10:12:38,456 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:12:58,472 | INFO | root | This is dashboard_actions2
+2026-02-12 10:12:58,569 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:13:23,310 | INFO | root | This is dashboard_actions2
+2026-02-12 10:13:23,359 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:13:50,688 | INFO | root | This is dashboard_actions2
+2026-02-12 10:13:50,754 | INFO | root | Starting invalid login test
+2026-02-12 10:13:59,951 | INFO | root | Starting login action
+2026-02-12 10:14:15,462 | INFO | root | Not on login page. Navigating back to login.
+2026-02-12 10:14:35,708 | INFO | root | Starting invalid login test
+2026-02-12 10:14:43,717 | INFO | root | Starting login action
+2026-02-12 10:14:59,093 | INFO | root | Not on login page. Navigating back to login.
+2026-02-12 10:15:22,530 | INFO | root | Starting valid login test
+2026-02-12 10:15:32,003 | INFO | root | Starting login action
+2026-02-12 10:15:47,508 | INFO | root | Not on login page. Navigating back to login.
+2026-02-12 10:19:09,482 | INFO | root | Setting up the Chrome WebDriver
+2026-02-12 10:19:20,436 | INFO | root | Starting login action
+2026-02-12 10:19:35,102 | INFO | root | Starting dashboard UI elements test
+2026-02-12 10:19:35,102 | INFO | root | This is dashboard_actions2
+2026-02-12 10:19:38,118 | INFO | root | This is dashboard_actions
+2026-02-12 10:19:38,473 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:20:13,469 | INFO | root | This is dashboard_actions2
+2026-02-12 10:20:13,511 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:20:57,060 | INFO | root | This is dashboard_actions2
+2026-02-12 10:20:57,180 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:21:41,651 | INFO | root | This is dashboard_actions2
+2026-02-12 10:21:41,715 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:22:12,955 | INFO | root | This is dashboard_actions2
+2026-02-12 10:22:13,011 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:22:46,327 | INFO | root | This is dashboard_actions2
+2026-02-12 10:22:46,438 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:23:35,096 | INFO | root | This is dashboard_actions2
+2026-02-12 10:23:35,220 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:24:30,141 | INFO | root | This is dashboard_actions2
+2026-02-12 10:24:30,212 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:25:10,747 | INFO | root | This is dashboard_actions2
+2026-02-12 10:25:10,871 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:25:37,537 | INFO | root | This is dashboard_actions2
+2026-02-12 10:25:37,654 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:25:52,486 | INFO | root | This is dashboard_actions2
+2026-02-12 10:25:52,597 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:26:11,233 | INFO | root | This is dashboard_actions2
+2026-02-12 10:26:11,350 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:26:22,038 | INFO | root | This is dashboard_actions2
+2026-02-12 10:26:22,157 | INFO | root | Starting invalid login test
+2026-02-12 10:26:28,323 | INFO | root | Starting login action
+2026-02-12 10:26:48,905 | INFO | root | Starting invalid login test
+2026-02-12 10:26:53,167 | INFO | root | Starting login action
+2026-02-12 10:27:13,668 | INFO | root | Starting valid login test
+2026-02-12 10:27:18,627 | INFO | root | Starting login action
+2026-02-12 10:32:05,643 | INFO | root | Setting up the Chrome WebDriver
+2026-02-12 10:32:18,891 | INFO | root | Starting login action
+2026-02-12 10:32:22,322 | INFO | root | Starting dashboard UI elements test
+2026-02-12 10:32:22,322 | INFO | root | This is dashboard_actions2
+2026-02-12 10:32:35,821 | INFO | root | This is dashboard_actions
+2026-02-12 10:32:35,931 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:32:50,112 | INFO | root | This is dashboard_actions2
+2026-02-12 10:32:50,126 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:33:04,649 | INFO | root | This is dashboard_actions2
+2026-02-12 10:33:04,699 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:33:32,728 | INFO | root | This is dashboard_actions2
+2026-02-12 10:33:32,746 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:33:53,917 | INFO | root | This is dashboard_actions2
+2026-02-12 10:33:53,945 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:34:09,058 | INFO | root | This is dashboard_actions2
+2026-02-12 10:34:09,083 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:34:30,360 | INFO | root | This is dashboard_actions2
+2026-02-12 10:34:30,376 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:35:11,900 | INFO | root | This is dashboard_actions2
+2026-02-12 10:35:11,913 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:35:28,709 | INFO | root | This is dashboard_actions2
+2026-02-12 10:35:28,742 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:35:41,439 | INFO | root | This is dashboard_actions2
+2026-02-12 10:35:41,470 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:35:57,991 | INFO | root | This is dashboard_actions2
+2026-02-12 10:35:58,007 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:36:17,745 | INFO | root | This is dashboard_actions2
+2026-02-12 10:36:17,774 | INFO | root | This is test_dashboard_navigation
+2026-02-12 10:36:32,559 | INFO | root | This is dashboard_actions2
+2026-02-12 10:36:32,586 | INFO | root | Starting invalid login test
+2026-02-12 10:36:39,626 | INFO | root | Starting login action
+2026-02-12 10:37:00,225 | INFO | root | Starting invalid login test
+2026-02-12 10:37:05,325 | INFO | root | Starting login action
+2026-02-12 10:37:25,352 | INFO | root | Starting valid login test
+2026-02-12 10:37:29,597 | INFO | root | Starting login action
+2026-02-12 11:47:24,153 | INFO | root | Setting up the Chrome WebDriver
+2026-02-12 11:47:32,639 | WARNING | selenium.webdriver.common.selenium_manager | Error sending stats to Plausible: error sending request for url (https://plausible.io/api/event)
+2026-02-12 11:47:53,537 | INFO | root | Starting login action
+2026-02-12 11:47:57,524 | INFO | root | Starting dashboard UI elements test
+2026-02-12 11:47:57,524 | INFO | root | This is dashboard_actions2
+2026-02-12 11:48:03,840 | INFO | root | This is dashboard_actions
+2026-02-12 11:48:04,004 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:48:12,584 | INFO | root | This is dashboard_actions2
+2026-02-12 11:48:12,600 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:48:21,037 | INFO | root | This is dashboard_actions2
+2026-02-12 11:48:21,080 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:48:36,634 | INFO | root | This is dashboard_actions2
+2026-02-12 11:48:36,677 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:48:46,291 | INFO | root | This is dashboard_actions2
+2026-02-12 11:48:46,324 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:49:03,198 | INFO | root | This is dashboard_actions2
+2026-02-12 11:49:03,234 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:49:31,407 | INFO | root | This is dashboard_actions2
+2026-02-12 11:49:31,442 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:50:21,601 | INFO | root | This is dashboard_actions2
+2026-02-12 11:50:21,627 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:52:22,140 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:54:27,051 | INFO | root | Setting up the Chrome WebDriver
+2026-02-12 11:55:34,022 | INFO | root | Starting login action
+2026-02-12 11:55:52,120 | INFO | root | Starting dashboard UI elements test
+2026-02-12 11:55:52,120 | INFO | root | This is dashboard_actions2
+2026-02-12 11:56:00,137 | INFO | root | This is dashboard_actions
+2026-02-12 11:56:00,264 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:56:45,043 | INFO | root | This is dashboard_actions2
+2026-02-12 11:56:45,059 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:56:50,507 | INFO | root | This is dashboard_actions2
+2026-02-12 11:56:50,528 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:56:58,939 | INFO | root | This is dashboard_actions2
+2026-02-12 11:56:58,970 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:57:06,153 | INFO | root | This is dashboard_actions2
+2026-02-12 11:57:06,168 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:57:22,287 | INFO | root | This is dashboard_actions2
+2026-02-12 11:57:22,313 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:57:54,288 | INFO | root | This is dashboard_actions2
+2026-02-12 11:57:54,321 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:58:09,920 | INFO | root | This is dashboard_actions2
+2026-02-12 11:58:09,949 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:58:17,681 | INFO | root | This is dashboard_actions2
+2026-02-12 11:58:17,713 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:58:28,659 | INFO | root | This is dashboard_actions2
+2026-02-12 11:58:28,693 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:58:44,282 | INFO | root | This is dashboard_actions2
+2026-02-12 11:58:44,316 | INFO | root | This is test_dashboard_navigation
+2026-02-12 11:59:05,982 | INFO | root | This is dashboard_actions2
+2026-02-12 11:59:06,048 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:00:39,518 | INFO | root | Starting invalid login test
+2026-02-12 12:00:45,701 | INFO | root | Starting invalid login test
+2026-02-12 12:00:52,537 | INFO | root | Starting login action
+2026-02-12 12:01:12,763 | INFO | root | Starting valid login test
+2026-02-12 12:01:20,355 | INFO | root | Starting login action
+2026-02-12 12:02:26,573 | INFO | root | Setting up the Chrome WebDriver
+2026-02-12 12:02:57,967 | INFO | root | Starting login action
+2026-02-12 12:03:04,491 | INFO | root | Starting dashboard UI elements test
+2026-02-12 12:03:04,491 | INFO | root | This is dashboard_actions2
+2026-02-12 12:03:27,301 | INFO | root | This is dashboard_actions
+2026-02-12 12:03:27,434 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:03:49,601 | INFO | root | This is dashboard_actions2
+2026-02-12 12:03:49,641 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:04:28,221 | INFO | root | This is dashboard_actions2
+2026-02-12 12:04:28,248 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:04:59,643 | INFO | root | This is dashboard_actions2
+2026-02-12 12:04:59,670 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:05:28,429 | INFO | root | This is dashboard_actions2
+2026-02-12 12:05:28,493 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:05:44,041 | INFO | root | This is dashboard_actions2
+2026-02-12 12:05:44,075 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:06:04,493 | INFO | root | This is dashboard_actions2
+2026-02-12 12:06:04,533 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:06:21,027 | INFO | root | This is dashboard_actions2
+2026-02-12 12:06:21,058 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:07:31,727 | INFO | root | This is dashboard_actions2
+2026-02-12 12:07:31,801 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:09:30,923 | INFO | root | This is dashboard_actions2
+2026-02-12 12:09:30,994 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:09:58,821 | INFO | root | This is dashboard_actions2
+2026-02-12 12:09:58,891 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:10:27,548 | INFO | root | This is dashboard_actions2
+2026-02-12 12:10:27,599 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:10:55,252 | INFO | root | This is dashboard_actions2
+2026-02-12 12:10:55,405 | INFO | root | Starting invalid login test
+2026-02-12 12:11:07,196 | INFO | root | Starting login action
+2026-02-12 12:11:27,884 | INFO | root | Starting invalid login test
+2026-02-12 12:11:37,847 | INFO | root | Starting login action
+2026-02-12 12:11:57,974 | INFO | root | Starting valid login test
+2026-02-12 12:12:08,825 | INFO | root | Starting login action
+2026-02-12 12:17:05,419 | INFO | root | Setting up the Chrome WebDriver
+2026-02-12 12:17:41,962 | INFO | root | Starting login action
+2026-02-12 12:17:44,604 | INFO | root | Starting dashboard UI elements test
+2026-02-12 12:17:44,604 | INFO | root | This is dashboard_actions2
+2026-02-12 12:17:51,391 | INFO | root | This is dashboard_actions
+2026-02-12 12:17:51,582 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:18:01,105 | INFO | root | This is dashboard_actions2
+2026-02-12 12:18:01,183 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:18:12,428 | INFO | root | This is dashboard_actions2
+2026-02-12 12:18:12,547 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:18:24,051 | INFO | root | This is dashboard_actions2
+2026-02-12 12:18:24,099 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:18:32,204 | INFO | root | This is dashboard_actions2
+2026-02-12 12:18:32,270 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:18:46,081 | INFO | root | This is dashboard_actions2
+2026-02-12 12:18:46,137 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:19:20,229 | INFO | root | This is dashboard_actions2
+2026-02-12 12:19:20,268 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:19:54,297 | INFO | root | This is dashboard_actions2
+2026-02-12 12:19:54,363 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:20:24,047 | INFO | root | This is dashboard_actions2
+2026-02-12 12:20:24,234 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:20:52,417 | INFO | root | This is dashboard_actions2
+2026-02-12 12:20:52,483 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:21:29,592 | INFO | root | This is dashboard_actions2
+2026-02-12 12:21:29,644 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:22:00,383 | INFO | root | This is dashboard_actions2
+2026-02-12 12:22:00,444 | INFO | root | This is test_dashboard_navigation
+2026-02-12 12:22:34,906 | INFO | root | This is dashboard_actions2
+2026-02-12 12:22:35,043 | INFO | root | Starting invalid login test
+2026-02-12 12:22:59,044 | INFO | root | Starting login action
+2026-02-12 12:23:20,058 | INFO | root | Starting invalid login test
+2026-02-12 12:23:38,643 | INFO | root | Starting login action
+2026-02-12 12:23:58,938 | INFO | root | Starting valid login test
+2026-02-12 12:24:14,292 | INFO | root | Starting login action

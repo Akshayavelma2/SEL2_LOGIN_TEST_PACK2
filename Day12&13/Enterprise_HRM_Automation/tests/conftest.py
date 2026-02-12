@@ -1,35 +1,32 @@
-# pytest auto loads it
-# No import required
-# Shared all accrossed tests
-# Corporate stand
-
 import pytest
 import logging
 from selenium import webdriver
-from selenium.webdriver.chrome.service import Service as ChromeService
-from webdriver_manager.chrome import ChromeDriverManager
+from selenium.webdriver.chrome.options import Options
+from src.config import BASE_URL
+from src.actions.login_actions import perform_login
 
-# Configure logging
-# mandatory in sorporate QA
-# Tracking execution and debugging
 logging.basicConfig(
     level=logging.INFO,
-    filename='logs/execution.log',
-    format='%(asctime)s - %(levelname)s - %(message)s'
+    format="%(asctime)s | %(levelname)s | %(name)s | %(message)s",
+    filename="logs/execution.log"
 )
 
-#Fixture to initialize and quit the Webdriver
-@pytest.fixture(scope="function")
+@pytest.fixture(scope="session")
 def driver():
-    logging.info("Setting up WebDriver")
-    # setup chrome WebDriver using webdriver_manager
-    service = ChromeService(ChromeDriverManager().install())
-    driver = webdriver.Chrome(service=service)
+    logging.info("Setting up the Chrome WebDriver")
 
-    # Maximize the browser window
-    driver.maximize_window()
+    chrome_options = Options()
+    chrome_options.add_argument("--start-maximized")
 
-    yield driver # Provide the fixture value to the test
+    driver = webdriver.Chrome(options=chrome_options)
 
-    logging.info("Quitting WebDriver")
-    driver.quit() # Quit the WebDriver after the test is done
+    yield driver
+
+    driver.quit()
+
+
+@pytest.fixture(scope="session")
+def logged_in_driver(driver):
+    driver.get(BASE_URL)
+    perform_login(driver, "Admin", "admin123")
+    return driver

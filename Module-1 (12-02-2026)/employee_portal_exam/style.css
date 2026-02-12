@@ -1,0 +1,47 @@
+body { 
+    font-family: Arial, sans-serif; 
+} 
+ 
+.page-container { 
+    display: flex; 
+    justify-content: center; 
+    margin-top: 100px; 
+} 
+ 
+.card { 
+    padding: 20px; 
+    border: 1px solid #ccc; 
+    width: 300px; 
+} 
+.form-group { 
+margin-bottom: 15px; 
+} 
+.btn { 
+padding: 8px 12px; 
+margin-right: 5px; 
+} 
+.primary { 
+background-color: blue; 
+color: white; 
+} 
+.secondary { 
+background-color: gray; 
+color: white; 
+} 
+.error-message { 
+color: red; 
+display: none; 
+} 
+.layout { 
+display: flex; 
+} 
+.sidebar { 
+width: 200px; 
+} 
+.content { 
+padding: 20px; 
+} 
+.employee-table td { 
+padding: 8px; 
+border: 1px solid #ddd; 
+}

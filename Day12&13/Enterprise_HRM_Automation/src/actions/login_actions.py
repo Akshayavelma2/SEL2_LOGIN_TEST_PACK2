@@ -1,12 +1,17 @@
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
+import logging
 
 
 def perform_login(driver, username, password):
-    wait = WebDriverWait(driver, 15)
+    logging.info("Starting login action")
+    wait = WebDriverWait(driver, 20)
 
-    # Wait for username field
+    # Wait until login page is fully loaded
+    wait.until(EC.url_contains("login"))
+
+    # Locate fields
     username_field = wait.until(
         EC.visibility_of_element_located((By.NAME, "username"))
     )
@@ -30,6 +35,7 @@ def perform_login(driver, username, password):
 
 
 def get_login_error_message(driver):
+    logging.info("Fetching login error message")
     wait = WebDriverWait(driver, 15)
 
     error_message_element = wait.until(
