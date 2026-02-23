@@ -1,0 +1,13 @@
+{
+  "pagesCreated": [
+    "LoginPage",
+    "DashboardPage"
+  ],
+  "testsCreated": 3,
+  "decoratorUsed": "capture_screenshot_on_fail",
+  "reusableHelpers": [
+    "wait_for",
+    "click",
+    "type_text"
+  ]
+}
