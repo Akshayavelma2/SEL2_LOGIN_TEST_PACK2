@@ -37,7 +37,11 @@ deactivate () {
 # unset irrelevant variables
 deactivate nondestructive
 
+<<<<<<< HEAD
 VIRTUAL_ENV="C:\Users\user\OneDrive\Desktop\capg\velma-akshaya\LMS-Tasks\SEL2_LOGIN_TEST_PACK2\myvenv"
+=======
+VIRTUAL_ENV="C:\Users\user\OneDrive\Desktop\capg\velma-akshaya\LMS-Tasks\SEL2_LOGIN_TEST_PACK\myvenv"
+>>>>>>> 83a873ad0fc72a20751628560b3fe16c2df3fb66
 export VIRTUAL_ENV
 
 _OLD_VIRTUAL_PATH="$PATH"

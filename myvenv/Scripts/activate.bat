@@ -8,7 +8,11 @@ if defined _OLD_CODEPAGE (
     "%SystemRoot%\System32\chcp.com" 65001 > nul
 )
 
+<<<<<<< HEAD
 set VIRTUAL_ENV=C:\Users\user\OneDrive\Desktop\capg\velma-akshaya\LMS-Tasks\SEL2_LOGIN_TEST_PACK2\myvenv
+=======
+set VIRTUAL_ENV=C:\Users\user\OneDrive\Desktop\capg\velma-akshaya\LMS-Tasks\SEL2_LOGIN_TEST_PACK\myvenv
+>>>>>>> 83a873ad0fc72a20751628560b3fe16c2df3fb66
 
 if not defined PROMPT set PROMPT=$P$G
 

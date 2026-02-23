@@ -1,3 +1,8 @@
+<<<<<<< HEAD
 pytest
 selenium
+=======
+selenium
+pytest
+>>>>>>> 83a873ad0fc72a20751628560b3fe16c2df3fb66
 webdriver-manager
