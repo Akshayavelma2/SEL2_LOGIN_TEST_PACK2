@@ -13,3 +13,4 @@ pytest -q > reports/test_result.txt
 - pages/
 - utils/
 - reports/
+"# SEL2_LOGIN_TEST_PACK" 
