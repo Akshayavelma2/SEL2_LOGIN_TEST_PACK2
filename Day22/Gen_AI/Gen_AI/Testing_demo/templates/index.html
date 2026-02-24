@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flask Basic Demo</title>
+</head>
+<body>
+    <h2>Simple Flask Demo</h2>
+    <form method="post">
+        <input type="text" name="name" placeholder="Enter your name">
+        <button type="submit"> submit</button>
+    </form>
+{% if message %}
+    <h3>{{ message }}</h3>
+{% endif %}
+</body>
+</html>
